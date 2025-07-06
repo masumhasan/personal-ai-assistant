@@ -1,5 +1,10 @@
 from dotenv import load_dotenv
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from livekit import agents
 from livekit.agents import AgentSession, Agent, RoomInputOptions
 from livekit.plugins import (
@@ -8,6 +13,8 @@ from livekit.plugins import (
 from livekit.plugins import google
 from prompts import AGENT_INSTRUCTION, SESSION_INSTRUCTION
 from tools import get_weather, search_web, send_email
+import utils.transport
+import utils.session
 load_dotenv()
 
 
